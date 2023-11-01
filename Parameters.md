@@ -13,3 +13,19 @@ See [Terminal](https://github.com/BoresXP/nodemcu-tools/wiki/Main-window#Termina
 See [Command Input](https://github.com/BoresXP/nodemcu-tools/wiki/Main-window#Command-Input)
 
 ## Snippets
+
+**"nodemcu-tools.snippets":** snippets are buttons at the bottom of main window (3) to run predefined commands on device on press.\
+See [Snippets](https://github.com/BoresXP/nodemcu-tools/wiki/Snippets)
+
+## Overwrite Snippets
+
+**"nodemcu-tools.overwriteSnippets":** Controls whether snippets in workspace should overwrite ones in user settings and defaults. By default _true_.\
+See [Snippets](https://github.com/BoresXP/nodemcu-tools/wiki/Snippets)
+
+## Device Filter
+
+**"nodemcu-tools.deviceFilterActive":**
+
+## Minify
+
+**"nodemcu-tools.minify.enabled":**
