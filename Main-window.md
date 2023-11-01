@@ -60,4 +60,4 @@ Here (5) you will find all connected NodeMCU devices (11). With right click conn
 
 ## Format ESP
 
-There is a **Format** button on right panel of the terminal. When you click on it, you will be prompted to format the ESP. This operation can take up to 30 seconds depending on the size of the flash and the architecture of the chip.
+There is the **Format** button on right panel of the terminal. When you click on it, you will be prompted to format the ESP. This operation can take up to 30 seconds depending on the size of the flash and the architecture of the chip.
