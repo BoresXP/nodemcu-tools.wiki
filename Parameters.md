@@ -2,8 +2,6 @@
 
 [Russian version](https://github.com/BoresXP/nodemcu-tools/wiki/Параметры)
 
-English version (in progress)
-
 ## Scrollback Size
 
 **"nodemcu-tools.terminal.scrollbackSize":**  how many lines of scrollback will terminal (1) have. Min - 10, max - 1000, default - 300.\
@@ -21,13 +19,25 @@ See [Snippets](https://github.com/BoresXP/nodemcu-tools/wiki/Snippets)
 
 ## Overwrite Snippets
 
-**"nodemcu-tools.overwriteSnippets":** Controls whether snippets in workspace should overwrite ones in user settings and defaults. By default _true_.\
+**"nodemcu-tools.overwriteSnippets":** Controls whether snippets in workspace should overwrite ones in user settings and defaults. Default - _true_.\
 See [Snippets](https://github.com/BoresXP/nodemcu-tools/wiki/Snippets)
 
 ## Device Filter
 
-**"nodemcu-tools.deviceFilterActive":**
+**"nodemcu-tools.deviceFilterActive":** Controls whether device filter is active - only known NodeMCU devices (USB vendor-id) will be listed. Default - _true_.
+
+A devices that not is NodeMCU type, for example, Arduino, can be connected to the user's computer via serial port. The extension will not be able to connect to them, so by default only devices with known vendorID will be listed.
+
+Set the **deviceFilterActive** option to _false_ to display _all_ connected devices, even with unknown VendorID.
+
+To add new vendorID to list of known ones, you can open an [issue](https://github.com/BoresXP/nodemcu-tools/issues ) and specify value of the vendorID. VendorID is rendered in tooltip on hover port name.
 
 ## Minify
 
-**"nodemcu-tools.minify.enabled":**
+**"nodemcu-tools.minify.enabled":** Controls whether the Lua code should be minified before upload with 'sendLine' and 'sendBlock' commands. Default - _false_.
+
+Set **minify.enable** option to _true_ to minify Lua code to be sent to device by **sendline** and **sendblock** commands. Lua code will be squeezed to one string by [luamin](https://github.com/mathiasbynens/luamin )
+
+If there is a syntax error in the code fragment being sent, the code will not be sent, and a warning pop-up window will appear with a brief description of the error found.
+
+It is recommended to set this option in workspace settings, this will make it possible to change the parameter without disconnecting with device.
