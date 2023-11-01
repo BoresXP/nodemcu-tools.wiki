@@ -1,5 +1,7 @@
 # Main Window
 
+[Russian version](https://github.com/BoresXP/nodemcu-tools/wiki/Главное-окно)
+
 ![](https://github.com/BoresXP/nodemcu-tools/blob/master/resources/docs/main-screen.png)
 
 ## Terminal

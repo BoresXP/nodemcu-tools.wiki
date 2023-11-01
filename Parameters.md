@@ -1,5 +1,7 @@
 # Parameters
 
+[Russian version](https://github.com/BoresXP/nodemcu-tools/wiki/Параметры)
+
 English version (in progress)
 
 ## Scrollback Size
