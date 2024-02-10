@@ -8,12 +8,22 @@ ALT commands are available by pressing ALT key when opening menu. On some versio
 
 > ⚠️ Note! The user's program should not be executed on ESP when file is being uploaded. Since print() from the program to the console may interfere.
 
-- **Upload to device:** upload selected file on device. If you have more than one device connected you will be presented with QuickPick UI to select device to upload file to.\
+- **Upload File(s) to device:** upload selected file (or multiple files) on device. If you have more than one device connected you will be presented with QuickPick UI to select device to upload file to.\
 It is also possible to upload multiple selected files to the device at once. To do this, you need to select multiple files or/and directories.\
-Any files and directories can be included in the selection, but only files with the _.lua_ extension, including files located in subdirectories, will be uploaded to the device.\
-It is necessary to make sure that after selecting  of files and directories, the cursor at the time of pressing the right mouse button is on the file, and not on the directory. Otherwise, the _Upload to device_ command will be inactive in the context menu.
+Any files and directories can be included in the selection, including files located in subdirectories, will be uploaded to the device.\
+It is necessary to make sure that after selecting  of files and directories, the cursor at the time of pressing the right mouse button is on the file, and not on the directory. Otherwise, the _Upload File(s) to device_ command will be inactive in the context menu.
 
 - [ALT] **Upload to device...** upload selected file on device (see above) but lets you change name under which file will be saved.
+
+- **Upload Folder to device** upload all files under folder on device. “Folder_name/” will be prepended to the file_names uploaded to the device.
+
+for example:
+
+| Folder on Host | ESP file name |
+| :--- | :--- |
+| 📂 http<br>!── 📜 main.css | http/main.css |
+  
+- [ALT] **Upload files under folder to device** upload all files under folder on device without adding path to the file names.
 
 - **Upload to device and set as LFS:** upload selected file on device (see above) and reloads LFS with it.
 
