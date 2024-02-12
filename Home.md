@@ -31,7 +31,7 @@ To install the extension, select the **Install** button.
 Minimum requirements:
 
 - VS Code >= v1.74
-- node.js >= v16
+- node.js >= v18
 
 > Recommendation.\
 > To perform code auto-completion for NodeMCU modules, it is proposed to use the sumneko's [LuaLS](https://github.com/LuaLS/lua-language-server ) with [addons](https://github.com/LuaLS/lua-language-server/wiki/Addons ) *nodemcu-esp32* and *nodemcu-esp8266*.
@@ -66,7 +66,7 @@ Minimum requirements:
 Минимальные требования:
 
 - версия VS Code >= 1.74
-- версия node.js >= 16
+- версия node.js >= 18
 
 > Рекомендация.\
 > Для реализации автодополнения функций NodeMCU в редакторе VS Code предлагается использовать расширение sumneko [LuaLS](https://github.com/LuaLS/lua-language-server) с подключенными [addons](https://github.com/LuaLS/lua-language-server/wiki/Addons) *nodemcu-esp32* и *nodemcu-esp8266*.
