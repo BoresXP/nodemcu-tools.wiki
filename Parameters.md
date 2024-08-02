@@ -41,3 +41,13 @@ Set **minify.enable** option to _true_ to minify Lua code to be sent to device b
 If there is a syntax error in the code fragment being sent, the code will not be sent, and a warning pop-up window will appear with a brief description of the error found.
 
 It is recommended to set this option in workspace settings, this will make it possible to change the parameter without disconnecting with device.
+
+## Connection Delay
+
+**"connectionDelay":** Connection delay between opening the serial device and starting the communication (in milliseconds).
+
+This parameter is intended to fix Reset-on-Connect Issue. See [Fixing Reset-on-Connect Issue](https://github.com/AndiDittrich/NodeMCU-Tool/blob/master/docs/Reset_on_Connect.md)
+
+connection-delay N which waits N milliseconds after establishing the connection and sends additional dummy sequences to trigger the auto-baudrate detection.
+
+The connection delay is applied 3 times, between each step. A value between 100...500ms has been approved as best option.
