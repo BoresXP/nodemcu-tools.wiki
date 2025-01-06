@@ -32,15 +32,23 @@ Set the **deviceFilterActive** option to _false_ to display _all_ connected devi
 
 To add new vendorID to list of known ones, you can open an [issue](https://github.com/BoresXP/nodemcu-tools/issues ) and specify value of the vendorID. VendorID is rendered in tooltip on hover port name.
 
-## Minify
+## Minify Lua
 
-**"nodemcu-tools.minify.enabled":** Controls whether the Lua code should be minified before upload with 'sendLine' and 'sendBlock' commands. Default - _false_.
+**"nodemcu-tools.minifyLua.enabled":** Controls whether the Lua code should be minified before upload with 'sendLine' and 'sendBlock' commands. Default - _false_.
 
-Set **minify.enable** option to _true_ to minify Lua code to be sent to device by **sendline** and **sendblock** commands. Lua code will be squeezed to one string by [luamin](https://github.com/mathiasbynens/luamin )
+Set **minifyLua.enabled** option to _true_ to minify Lua code to be sent to device by **sendline** and **sendblock** commands. Lua code will be squeezed to one string by [luamin](https://github.com/mathiasbynens/luamin )
 
 If there is a syntax error in the code fragment being sent, the code will not be sent, and a warning pop-up window will appear with a brief description of the error found.
 
 It is recommended to set this option in workspace settings, this will make it possible to change the parameter without disconnecting with device.
+
+## Minify JSON
+
+**"nodemcu-tools.minifyJSON.enabled":** Controls whether a JSON file should be minified before uploading to the device. Default - _true_.
+
+If there is a syntax error in the JSON file being sent, the file will not be sent, and a warning pop-up window will appear with a brief description of the error found.
+
+This option may be useful if you store the configuration of user programs in a JSON file.
 
 ## Connection Delay
 
