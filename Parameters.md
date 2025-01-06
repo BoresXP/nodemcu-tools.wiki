@@ -52,10 +52,13 @@ This option may be useful if you store the configuration of user programs in a J
 
 ## Connection Delay
 
-**"connectionDelay":** Connection delay between opening the serial device and starting the communication (in milliseconds).
+**"nodemcu-tools.connectionDelay":** Connection delay between opening the serial device and starting the communication (in milliseconds).
 
 This parameter is intended to fix Reset-on-Connect Issue. See [Fixing Reset-on-Connect Issue](https://github.com/AndiDittrich/NodeMCU-Tool/blob/master/docs/Reset_on_Connect.md)
 
-connection-delay N which waits N milliseconds after establishing the connection and sends additional dummy sequences to trigger the auto-baudrate detection.
+connection-delay N which waits N milliseconds after establishing the connection and sends additional requests in order to
+- perform an dummy read from the serial port, collecting garbage that some ESPs outputs to the port, or
+- trigger the auto-baudrate detection for ESP firmware that supports it.
+
 
 The connection delay is applied 3 times, between each step. A value between 100...500ms has been approved as best option.
