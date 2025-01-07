@@ -44,7 +44,7 @@ It is recommended to set this option in workspace settings, this will make it po
 
 ## Minify JSON
 
-**"nodemcu-tools.minifyJSON.enabled":** Controls whether a JSON file should be minified before uploading to the device. Default - _true_.
+**"nodemcu-tools.minifyJSON.enabled":** Controls whether a JSON file should be minified before uploading to the device. Default - _false_.
 
 If there is a syntax error in the JSON file being sent, the file will not be sent, and a warning pop-up window will appear with a brief description of the error found.
 
