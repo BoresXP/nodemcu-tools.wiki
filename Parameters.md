@@ -62,3 +62,16 @@ connection-delay N which waits N milliseconds after establishing the connection 
 
 
 The connection delay is applied 3 times, between each step. A value between 100...500ms has been approved as best option.
+## Upload Baud rate
+
+**"nodemcu-tools.uploadBaudrate"** baudrate in bps at which files will be uploaded via the serial port.
+
+The default value of 115200 is equivalent to the absence of the parameter and the extension will not attempt to change the file upload speed.
+
+This option is only applicable for the ESP8266 and for ESP32 with firmware based on esp-idf3, esp-idf4. ESP32 with firmware based on esp-idf5, containing the `console` module, do not support dynamic baud rate change on the serial port.
+
+Moreover, for an ESP with built-in USB-serial-JTAG, or USB-CDC, there is no such thing as a baudrate. Any baudrate set by the host (=your computer) is ignored; the peripheral device will always send and receive data at the maximum speed allowed by the USB connection.
+
+The extension will attempt to set the increased baud rate only for files larger than 5K. For smaller files, the overhead of switching the speed may negate the increased transfer rate.
+
+> ⚠️ Note! the _uploadBaudrate_ setting is common for **all** connected ESPs.
