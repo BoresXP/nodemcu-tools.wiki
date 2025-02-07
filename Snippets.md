@@ -4,7 +4,7 @@
 
 English version (in progress)
 
-Buttons to run predefined commands on press. You can customize predefined commands in [Parameters](https://github.com/BoresXP/nodemcu-tools/wiki/Parameters/#Snippets). Extension comes with some predefined snippets. You can see command text in tooltip by holding the cursor over the button for 2 seconds.
+Buttons to run predefined commands on press. You can customize predefined commands in [Settings](https://github.com/BoresXP/nodemcu-tools/wiki/Settings/#Snippets). Extension comes with some predefined snippets. You can see command text in tooltip by holding the cursor over the button for 2 seconds.
 
 The **nodemcu-tools.snippets** is an object, each of the properties of which is a single snippet in the format:
 
@@ -27,7 +27,7 @@ There are three levels of snippets: _Default -> User -> Workspace_
 - _User_ snippets are defined by user in VSCode User settings
 - _Workspace_ snippets are defined by user in VSCode Workspace settings
 
-It's recommended to set the [Overwrite Snippets](https://github.com/BoresXP/nodemcu-tools/wiki/Parameters#overwrite-snippets) setting to `false` to merge _Workspace_ settings with _Default_ and _User_ ones.
+It's recommended to set the [Overwrite Snippets](https://github.com/BoresXP/nodemcu-tools/wiki/Settings#overwrite-snippets) setting to `false` to merge _Workspace_ settings with _Default_ and _User_ ones.
 
 Here are some real snippets. Remove comments before using.
 

@@ -50,7 +50,7 @@ To clear terminal use button (8) on the right. If you scroll terminal up it will
 
 ## Command Input
 
-Use this input (2) to write or paste command. Command will be posted to device after pressing Return button or pressing button (10) on the right. Use Up/Down keys to navigate command history. History size can be adjusted in [Command History Size](https://github.com/BoresXP/nodemcu-tools/wiki/Parameters#command-history-size).
+Use this input (2) to write or paste command. Command will be posted to device after pressing Return button or pressing button (10) on the right. Use Up/Down keys to navigate command history. History size can be adjusted in [Command History Size](https://github.com/BoresXP/nodemcu-tools/wiki/Settings#command-history-size).
 
 ## Status Bar
 
