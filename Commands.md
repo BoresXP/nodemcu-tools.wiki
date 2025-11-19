@@ -17,12 +17,15 @@ It is necessary to make sure that after selecting  of files and directories, the
 
 - **Upload Folder to device** upload all files under folder on device. “Folder_name/” will be prepended to the file_names uploaded to the device.
 
+>Strictly speaking, there is no concept of a "folder" in the spiffs file system. There is only a file name, with a maximum length of 32 bytes.
+>That is, 'foldername/filename.ext' is the file name, not the file structure. What we see in the explorer tree is just an imitation.
+
 for example:
 
 | Folder on Host | ESP file name |
 | :--- | :--- |
 | 📂 http<br>!── 📜 main.css | http/main.css |
-  
+
 - [ALT] **Upload files under folder to device** upload all files under folder on device without adding path to the file names.
 
 - **Upload to device and set as LFS:** upload selected file on device (see above) and reloads LFS with it.
@@ -32,6 +35,8 @@ for example:
 - **Upload to device and compile:** upload file to device (see above), compile it and remove source.
 
 - [ALT] **Run on device:** upload selected file to device, execute it with dofile command and immediately delete it from device. Usefull for executing long configuration scripts (for example, to reconfigure LFS and SSPIF sizes).
+
+- **Upload File as 'folder/file.ext'** the selected file will be written as 'upper_folder_name/file_name.ext' to ESP. Only one nesting level is allowed.
 
 > ⚠️ Note! To execute the following commands, a cross-compiler _luac.cross_ is required.\
 > See [Cross compiling](https://github.com/BoresXP/nodemcu-tools/wiki/Cross-compiling)
@@ -60,6 +65,8 @@ Compiled file is placed in the folder defined in 'OutDir' parameter. (see [Cross
 - [ALT] **Download as...:** download file to host machine (see above) but lets you change name under which file will be saved.
 
 - **Run:** run _.lua_ or _.lc_ file on device. It just executes `dofile` command which you will see in terminal. Also, the file can be runned on device by pressing on popup ▷ icon.
+
+- **Delete folder** delete all files under "folder". Since the "folder" is part of file_name it will also be deleted.
 
 ## Active editor window
 
