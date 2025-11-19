@@ -75,3 +75,16 @@ Moreover, for an ESP with built-in USB-serial-JTAG, or USB-CDC, there is no such
 The extension will attempt to set the increased baud rate only for files larger than 5K. For smaller files, the overhead of switching the speed may negate the increased transfer rate.
 
 > ⚠️ Note! the _uploadBaudrate_ setting is common for **all** connected ESPs.
+
+## Flash
+
+**"nodemcu-tools.flash"** is an object, with following properties:
+
+- "chipModel": the ESP model. Required.
+- "target": Sets the flash size. This option is required only for esp8266.
+- "esptool": command line to run esptool.py (Default is "esptool").
+- "firmwareDir": the directory in workspace where the binary files of the firmware are located. (Default is "bin").
+- "baud": speed "115200" for ESP8266, "460800" for ESP32XX.
+- "legacy": set `true` if version of esptool is < 5.0 (Default is `false`)
+
+See [Flash](https://github.com/BoresXP/nodemcu-tools/wiki/Flash) for more info.
