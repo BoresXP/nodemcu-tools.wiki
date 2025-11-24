@@ -88,3 +88,15 @@ You can build an LFS image on host machine and upload it on device. Pressing `Ct
 - **NodeMCU: Build LFS on host machine:** builds _lfs.img_ on host machine without uploading it on device. The _lfs.img_ will be placed in folder, defined in 'OutDir' parameter.
 
 - **NodeMCU: Builds LFS and upload to device via serial port:** builds _lfs.img_ on host machine and upload it on device with reloading LFS.
+
+## Service commands
+
+- **NodeMCU: Convert the selected block into a snippet** this command helps the user to create a [snippet](https://github.com/BoresXP/nodemcu-tools/wiki/Snippets) to insert it into the`settings.json`.
+
+The maximum snippet length is 254 characters. When creating large snippets, compression of the source code is required to meet the specified size.
+
+To execute the command select a code chunk, then press `Ctrl+Shift+P -> NodeMCU: Convert the selected block into a snippet`
+
+- **NodeMCU: Flash device** see [Flash](https://github.com/BoresXP/nodemcu-tools/wiki/Flash)
+
+- **NodeMCU: Erase flash**  see [Flash](https://github.com/BoresXP/nodemcu-tools/wiki/Flash)

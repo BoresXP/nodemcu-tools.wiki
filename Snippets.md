@@ -46,3 +46,5 @@ Note the double backslash before the line feed characters `\n`. For `\t` you wil
     "WiFi state": "print('ip: %s\\tmask: %s\\tgw: %s'%{wifi.sta.getip()}..'\\thostname: %s'%wifi.sta.gethostname())"
    }
 ```
+
+There is a convinient [command](https://github.com/BoresXP/nodemcu-tools/wiki/Commands#Service-commands) to create snippet from a code chunk.
