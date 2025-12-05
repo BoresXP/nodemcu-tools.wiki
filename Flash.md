@@ -17,11 +17,13 @@ Before, you need to add the [nodemcu-tools.flash](https://github.com/BoresXP/nod
 - "baud": speed "115200" for ESP8266, "460800" for ESP32XX.
 - "legacy": set `true` if version of esptool is < 5.0 (Default is `false`)
 
-In version 5.0 of esptool, all commands / options names have replaced underscores (_) with dashes (-) (e.g., flash_id -> flash-id). Old names will print deprecation warnings
-
-The `legacy` option can be set to `true` in order to use esptool versions < 5.0.
-
+> In version 5.0 of esptool, all commands / options names have replaced underscores (_) with dashes (-) (e.g., flash_id -> flash-id). Old names will print deprecation warnings\
+The `legacy` option can be set to `true` in order to use esptool versions < 5.0.\
 If "legacy"=`true`, arguments with underscores will be used on the command line. If "legacy"=`false` (default), then hyphenated arguments will be used on the command line.
+
+- "firmware": file name of an aggregated binary as is produced for example by the cloud build service. This option is relevant only for esp8266 and aggregated binary.
+
+> If you build your firmware with the cloud builder or the Docker image, or any other method that produces a combined binary, then you can specify firmware file name (e.g nodemcu-release-11-modules-2025-12-05-06-25-08-float.bin) and that file will be flashed directly to address 0x00000.
 
 ## Files
 
@@ -40,6 +42,10 @@ The extension gets arguments for flashing ESP32xx from the 'flasher_args' file.j
 
 - for esp8266:
 
+If you build your firmware with the cloud builder or the Docker image, or any other method that produces a combined binary, then you can use that file (e.g nodemcu-release-11-modules-2025-12-05-06-25-08-float.bin) or rename it.
+
+Otherwise, if you built your own firmware from source code:
+
 | _file_ | _from nodemcu-firmware_ |
 | :----- | :----- |
 | 0x00000.bin| bin/0x00000.bin |
@@ -55,7 +61,8 @@ The extension gets arguments for flashing ESP32xx from the 'flasher_args' file.j
   "chipModel": "esp8266",
   "target": "flash4m", // this option is required only for esp8266
   "baud": "115200",
-  "legacy": true // optional. Default false
+  "legacy": true, // optional. Default false
+  "firmware": "nodemcu-release-11-modules-2025-12-05-06-25-08-float.bin" // an aggregated binary as is produced for example by the cloud build service
 }
 
 // example for esp32xx.
