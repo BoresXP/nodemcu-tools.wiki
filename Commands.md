@@ -68,6 +68,8 @@ Compiled file is placed in the folder defined in 'OutDir' parameter. (see [Cross
 
 - **Delete folder** delete all files under "folder". Since the "folder" is part of file_name it will also be deleted.
 
+- **Rename** command renames a file on device.
+
 ## Active editor window
 
 These commands are active only when the connection to the device is established and the focus is on the editor window with the _.lua_ file open. The command can be executed either by clicking on the icon in the upper right corner of the active editor window, or from the context menu that drops down by pressing the right mouse button. Also, hotkeys can be assigned to these commands.
