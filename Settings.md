@@ -4,27 +4,27 @@
 
 ## Scrollback Size
 
-**"nodemcu-tools.terminal.scrollbackSize":**  how many lines of scrollback will terminal (1) have. Min - 10, max - 1000, default - 300.\
+**"nodemcu-tools.terminal.scrollbackSize"**  how many lines of scrollback will terminal (1) have. Min - 10, max - 1000, default - 300.\
 See [Terminal](https://github.com/BoresXP/nodemcu-tools/wiki/Main-window#Terminal)
 
 ## Command History Size
 
-**"nodemcu-tools.terminal.commandHistorySize":** how many commands will be held in history. You can navigate command history by pressing up and down arrow keys in command input box (2). Min - 0, max - 100, default - 30.\
+**"nodemcu-tools.terminal.commandHistorySize"** how many commands will be held in history. You can navigate command history by pressing up and down arrow keys in command input box (2). Min - 0, max - 100, default - 30.\
 See [Command Input](https://github.com/BoresXP/nodemcu-tools/wiki/Main-window#Command-Input)
 
 ## Snippets
 
-**"nodemcu-tools.snippets":** snippets are buttons at the bottom of main window (3) to run predefined commands on device on press.\
+**"nodemcu-tools.snippets"** snippets are buttons at the bottom of main window (3) to run predefined commands on device on press.\
 See [Snippets](https://github.com/BoresXP/nodemcu-tools/wiki/Snippets)
 
 ## Overwrite Snippets
 
-**"nodemcu-tools.overwriteSnippets":** Controls whether snippets in workspace should overwrite ones in user settings and defaults. Default - _true_.\
+**"nodemcu-tools.overwriteSnippets"** Controls whether snippets in workspace should overwrite ones in user settings and defaults. Default - _true_.\
 See [Snippets](https://github.com/BoresXP/nodemcu-tools/wiki/Snippets)
 
 ## Device Filter
 
-**"nodemcu-tools.deviceFilterActive":** Controls whether device filter is active - only known NodeMCU devices (USB vendor-id) will be listed. Default - _true_.
+**"nodemcu-tools.deviceFilterActive"** Controls whether device filter is active - only known NodeMCU devices (USB vendor-id) will be listed. Default - _true_.
 
 A devices that not is NodeMCU type, for example, Arduino, can be connected to the user's computer via serial port. The extension will not be able to connect to them, so by default only devices with known vendorID will be listed.
 
@@ -34,7 +34,7 @@ To add new vendorID to list of known ones, you can open an [issue](https://githu
 
 ## Minify Lua
 
-**"nodemcu-tools.minifyLua.enabled":** Controls whether the Lua code should be minified before upload with 'sendLine' and 'sendBlock' commands. Default - _false_.
+**"nodemcu-tools.minifyLua.enabled"** Controls whether the Lua code should be minified before upload with 'sendLine' and 'sendBlock' commands. Default - _false_.
 
 Set **minifyLua.enabled** option to _true_ to minify Lua code to be sent to device by **sendline** and **sendblock** commands. Lua code will be squeezed to one string by [luamin](https://github.com/mathiasbynens/luamin )
 
@@ -44,7 +44,7 @@ It is recommended to set this option in workspace settings, this will make it po
 
 ## Minify JSON
 
-**"nodemcu-tools.minifyJSON.enabled":** Controls whether a JSON file should be minified before uploading to the device. Default - _false_.
+**"nodemcu-tools.minifyJSON.enabled"** Controls whether a JSON file should be minified before uploading to the device. Default - _false_.
 
 If there is a syntax error in the JSON file being sent, the file will not be sent, and a warning pop-up window will appear with a brief description of the error found.
 
@@ -52,7 +52,7 @@ This option may be useful if you store the configuration of user programs in a J
 
 ## Connection Delay
 
-**"nodemcu-tools.connectionDelay":** Connection delay between opening the serial device and starting the communication (in milliseconds).
+**"nodemcu-tools.connectionDelay"** Connection delay between opening the serial device and starting the communication (in milliseconds).
 
 This parameter is intended to fix Reset-on-Connect Issue. See [Fixing Reset-on-Connect Issue](https://github.com/AndiDittrich/NodeMCU-Tool/blob/master/docs/Reset_on_Connect.md)
 
